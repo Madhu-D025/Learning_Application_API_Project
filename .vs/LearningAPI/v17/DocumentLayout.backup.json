@@ -1,0 +1,438 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ITEOS_Projects\\LearningAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\controllers\\batchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\controllers\\batchcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\controllers\\coursecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\models\\batch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\models\\batch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\models\\authmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\models\\authmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\services\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\services\\authmasterservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\services\\authmasterservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\controllers\\authmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\controllers\\authmastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\dbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\dbcontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\services\\documentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\services\\documentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\services\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\services\\log.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\models\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\models\\activity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\controllers\\mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\controllers\\mastercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\services\\smsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\services\\smsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\logs\\email log\\email log2026-01-07.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\logs\\email log\\email log2026-01-07.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\logs\\change password\\change password2026-01-07.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\logs\\change password\\change password2026-01-07.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\logs\\login log\\login log2026-01-07.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\logs\\login log\\login log2026-01-07.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\logs\\new roles\\new roles2026-01-07.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\logs\\new roles\\new roles2026-01-07.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\logs\\apps\\apps2026-01-07.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\logs\\apps\\apps2026-01-07.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\models\\master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\models\\master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|d:\\iteos_projects\\learningapi\\learningapi\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5AE97F66-801E-41AA-8A1D-9B33A336DC26}|LearningAPI\\LearningAPI.csproj|solutionrelative:learningapi\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CourseController.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\CourseController.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Controllers\\CourseController.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\CourseController.cs",
+              "RelativeToolTip": "LearningAPI\\Controllers\\CourseController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAowFEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T12:03:50.407Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\EmailService.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Services\\EmailService.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\EmailService.cs",
+              "RelativeToolTip": "LearningAPI\\Services\\EmailService.cs",
+              "ViewState": "AgIAAH4EAAAAAAAAAAAcwOEEAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:23:50.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "LearningAPI\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAYwPEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T04:45:31.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthMasterServices.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\AuthMasterServices.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Services\\AuthMasterServices.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\AuthMasterServices.cs",
+              "RelativeToolTip": "LearningAPI\\Services\\AuthMasterServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoBAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:22:49.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Batch.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\Batch.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Models\\Batch.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\Batch.cs",
+              "RelativeToolTip": "LearningAPI\\Models\\Batch.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA4wCUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T11:12:43.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BatchController.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\BatchController.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Controllers\\BatchController.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\BatchController.cs",
+              "RelativeToolTip": "LearningAPI\\Controllers\\BatchController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T10:04:54.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthMaster.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\AuthMaster.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Models\\AuthMaster.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\AuthMaster.cs",
+              "RelativeToolTip": "LearningAPI\\Models\\AuthMaster.cs",
+              "ViewState": "AgIAACECAAAAAAAAAAAcwCcCAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:24:13.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthMasterController.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\AuthMasterController.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Controllers\\AuthMasterController.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\AuthMasterController.cs",
+              "RelativeToolTip": "LearningAPI\\Controllers\\AuthMasterController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:22:36.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Services\\AuthService.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\AuthService.cs",
+              "RelativeToolTip": "LearningAPI\\Services\\AuthService.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAcwHAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:23:12.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "LearningAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAgwC0AAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:22:20.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "LearningAPI\\appsettings.json",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\appsettings.json",
+              "RelativeToolTip": "LearningAPI\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-07T09:18:32.842Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Program.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Program.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Program.cs",
+              "RelativeToolTip": "LearningAPI\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACAAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:19:22.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Models\\Course.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\Course.cs",
+              "RelativeToolTip": "LearningAPI\\Models\\Course.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAA8wDgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:51:48.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\DBContext\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\DBContext\\AppDbContext.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\DBContext\\AppDbContext.cs",
+              "RelativeToolTip": "LearningAPI\\DBContext\\AppDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAIAzwCEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:17:54.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DocumentService.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\DocumentService.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Services\\DocumentService.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\DocumentService.cs",
+              "RelativeToolTip": "LearningAPI\\Services\\DocumentService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAgwD4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:23:39.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Activity.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\Activity.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Models\\Activity.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\Activity.cs",
+              "RelativeToolTip": "LearningAPI\\Models\\Activity.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA5wBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T09:58:14.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Log.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\Log.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Services\\Log.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\Log.cs",
+              "RelativeToolTip": "LearningAPI\\Services\\Log.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T06:37:14.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MasterController.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\MasterController.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Controllers\\MasterController.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Controllers\\MasterController.cs",
+              "RelativeToolTip": "LearningAPI\\Controllers\\MasterController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:23:02.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SMSService.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\SMSService.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Services\\SMSService.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Services\\SMSService.cs",
+              "RelativeToolTip": "LearningAPI\\Services\\SMSService.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAgwF0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:24:00.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Client.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Models\\Client.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\Client.cs",
+              "RelativeToolTip": "LearningAPI\\Models\\Client.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:45:11.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Master.cs",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\Master.cs",
+              "RelativeDocumentMoniker": "LearningAPI\\Models\\Master.cs",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Models\\Master.cs",
+              "RelativeToolTip": "LearningAPI\\Models\\Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T09:45:13.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Change Password2026-01-07.txt",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Logs\\Change Password\\Change Password2026-01-07.txt",
+              "RelativeDocumentMoniker": "LearningAPI\\Logs\\Change Password\\Change Password2026-01-07.txt",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Logs\\Change Password\\Change Password2026-01-07.txt",
+              "RelativeToolTip": "LearningAPI\\Logs\\Change Password\\Change Password2026-01-07.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-07T10:40:35.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Email Log2026-01-07.txt",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Logs\\Email Log\\Email Log2026-01-07.txt",
+              "RelativeDocumentMoniker": "LearningAPI\\Logs\\Email Log\\Email Log2026-01-07.txt",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Logs\\Email Log\\Email Log2026-01-07.txt",
+              "RelativeToolTip": "LearningAPI\\Logs\\Email Log\\Email Log2026-01-07.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-07T10:40:43.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Apps2026-01-07.txt",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Logs\\Apps\\Apps2026-01-07.txt",
+              "RelativeDocumentMoniker": "LearningAPI\\Logs\\Apps\\Apps2026-01-07.txt",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Logs\\Apps\\Apps2026-01-07.txt",
+              "RelativeToolTip": "LearningAPI\\Logs\\Apps\\Apps2026-01-07.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-07T09:54:18.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "New Roles2026-01-07.txt",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Logs\\New Roles\\New Roles2026-01-07.txt",
+              "RelativeDocumentMoniker": "LearningAPI\\Logs\\New Roles\\New Roles2026-01-07.txt",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Logs\\New Roles\\New Roles2026-01-07.txt",
+              "RelativeToolTip": "LearningAPI\\Logs\\New Roles\\New Roles2026-01-07.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-07T10:05:21.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Login Log2026-01-07.txt",
+              "DocumentMoniker": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Logs\\Login Log\\Login Log2026-01-07.txt",
+              "RelativeDocumentMoniker": "LearningAPI\\Logs\\Login Log\\Login Log2026-01-07.txt",
+              "ToolTip": "D:\\ITEOS_Projects\\LearningAPI\\LearningAPI\\Logs\\Login Log\\Login Log2026-01-07.txt",
+              "RelativeToolTip": "LearningAPI\\Logs\\Login Log\\Login Log2026-01-07.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-07T10:05:26.208Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
